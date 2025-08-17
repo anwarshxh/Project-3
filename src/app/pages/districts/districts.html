@@ -1,0 +1,16 @@
+<div class="bg-dark text-white p-4">
+<div class="container">
+  <h2 class="text-center mb-4">Districts of Kerala</h2>
+    <div class="row">
+      @for (item of districts; track item.id) {
+        <div class="col mb-4">
+          <app-card 
+            [title]="item.title"
+            [disc]="item.disc"
+            [img]="item.img">
+          </app-card>
+        </div>
+      }
+    </div>
+  </div>
+  </div>
